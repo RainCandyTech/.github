@@ -3,15 +3,10 @@
 
 
 # Introduction
-RainCandy Technology is an individual studio founded in 2013, focus on computer technology stuffs. We have always believed that the magic of "enthusiasm" can bring the power to change the world.
+RainCandy Technology is an individual studio founded in 2013, focus on computer technology stuffs. We have always believed that the magic of "enthusiasm" can bring the power to change the world. Our research area is dedicated to the localization revision and repackaging of computer software.
 
-# Our research areas
-- Budget computer hardware and accessories, especially the following ones
-  - NVIDIA P10x & CMP series GPU (P106-100, CMP 40HX, etc)
-- Hacking and localization of computer software, especially the following ones
-  - Corel VideoStudio
-  - MathType By WIRIS
-  - Kingsoft WPS Office
+# Meaning of the name
+The name "RainCandy Technology" originates from the loading screen of the game [NEEDY STREAMER OVERLOAD](https://whysoserious.jp/needy/en/). Just like OMGkawaiiAngel, everyone on the internet possesses powers that transcend reality.
 
 # Follow us...
 WeChat: [雨糖科技](https://github.com/RainCandyTech/.github/blob/main/wechat_qrcode/wechat_qrcode.png)</br>

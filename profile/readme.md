@@ -11,8 +11,8 @@ The name "RainCandy Technology" originates from the loading screen of the game [
 # Follow us...
 WeChat: [雨糖科技](https://github.com/RainCandyTech/.github/blob/main/wechat_qrcode/wechat_qrcode.png)</br>
 Baidu Tieba: [雨糖科技RCTech](https://tieba.baidu.com/home/main?id=tb.1.be06e796.GJjL12LJ_4OX9VRZDkJfFw)</br>
-Baidu Tieba: [雨糖科技1208](https://tieba.baidu.com/home/main?id=tb.1.4f30aba2.1enDDnRy_4lIAwsVI7vnxg)</br>
 Bilibili：[雨糖科技](https://space.bilibili.com/6810242)</br>
+osu!: [XiaoYeNet](https://osu.ppy.sh/users/5595489)</br>
 wvbCommunity: [雨糖科技](https://community.wvbtech.com/u/RainCandy)</br>
 
 ![Logo by HouYu](./logo.jpg)
